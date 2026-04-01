@@ -1,0 +1,9 @@
+Main.class
+service\DecisionAnalysisService.class
+service\CriterionService.class
+service\EvaluationService.class
+service\AlternativeService.class
+model\Alternative.class
+model\Criterion.class
+model\Evaluation.class
+database\DBConnection.class
